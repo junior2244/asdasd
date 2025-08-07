@@ -1,0 +1,1 @@
+export const checkPassword = (password: string) => password === "order66";

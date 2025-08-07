@@ -1,0 +1,1 @@
+export const ranks = ["Trooper", "Corporal", "Sergeant", "Captain", "Commander"];

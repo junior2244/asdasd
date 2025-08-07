@@ -1,0 +1,14 @@
+[
+  {
+    "name": "CT-7567 Rex",
+    "rank": "Captain",
+    "unit": "501st",
+    "status": "Active"
+  },
+  {
+    "name": "CT-5555 Fives",
+    "rank": "Sergeant",
+    "unit": "ARC",
+    "status": "KIA"
+  }
+]
